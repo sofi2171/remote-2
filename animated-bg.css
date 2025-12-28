@@ -1,0 +1,95 @@
+.animated-bg {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    overflow: hidden;
+}
+
+.gradient-orb {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(60px);
+    opacity: 0.4;
+}
+
+.orb1 {
+    width: 500px;
+    height: 500px;
+    background: radial-gradient(circle, #3b82f6 0%, transparent 70%);
+    top: -200px;
+    left: -100px;
+}
+
+.orb2 {
+    width: 400px;
+    height: 400px;
+    background: radial-gradient(circle, #8b5cf6 0%, transparent 70%);
+    bottom: -150px;
+    right: -100px;
+}
+
+.orb3 {
+    width: 300px;
+    height: 300px;
+    background: radial-gradient(circle, #10b981 0%, transparent 70%);
+    top: 50%;
+    right: 20%;
+}
+
+/* Floating Particles */
+.particle {
+    position: absolute;
+    background: #3b82f6;
+    border-radius: 50%;
+    animation: particleFloat 8s linear infinite;
+}
+
+/* Geometric Shapes */
+.geo-shape {
+    position: absolute;
+    animation: rotate 20s linear infinite;
+}
+
+.triangle {
+    width: 0;
+    height: 0;
+    border-left: 15px solid transparent;
+    border-right: 15px solid transparent;
+    border-bottom: 25px solid rgba(59, 130, 246, 0.3);
+}
+
+.square {
+    width: 20px;
+    height: 20px;
+    background: rgba(139, 92, 246, 0.3);
+    transform: rotate(45deg);
+}
+
+.circle {
+    width: 30px;
+    height: 30px;
+    border: 2px solid rgba(16, 185, 129, 0.3);
+    border-radius: 50%;
+}
+
+/* Animations */
+@keyframes float {
+    0%, 100% { transform: translateY(0px) rotate(0deg); }
+    33% { transform: translateY(-30px) rotate(120deg); }
+    66% { transform: translateY(30px) rotate(240deg); }
+}
+
+@keyframes particleFloat {
+    0% { transform: translateY(100vh) rotate(0deg); opacity: 0; }
+    10% { opacity: 1; }
+    90% { opacity: 1; }
+    100% { transform: translateY(-100px) rotate(360deg); opacity: 0; }
+}
+
+@keyframes rotate {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
